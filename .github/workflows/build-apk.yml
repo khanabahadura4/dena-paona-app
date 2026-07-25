@@ -16,7 +16,7 @@ jobs:
       - name: Node.js সেটআপ
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Java (JDK 21) সেটআপ
         uses: actions/setup-java@v4
